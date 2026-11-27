@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "US HTS Tariff - 14,300 codes with duty rates"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 14,302 US Harmonized Tariff Schedule lines: general, special and column 2 duty rates, units, by HTS code or description. Embedded USITC data, pay per record."
+url: "https://apify.com/phonic_lily/us-hts-tariff"
+repository-code: "https://github.com/adminglobalcostdata/us-hts-tariff"
+date-released: 2026-11-27
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - hts

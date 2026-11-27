@@ -1,0 +1,49 @@
+{
+ "columns": [
+  {
+   "name": "hts_code",
+   "type": "string",
+   "description": "HTS code."
+  },
+  {
+   "name": "hs2",
+   "type": "string",
+   "description": "HS chapter (first 2 digits), derived from the code."
+  },
+  {
+   "name": "hs4",
+   "type": "string",
+   "description": "HS heading (first 4 digits), derived from the code."
+  },
+  {
+   "name": "hs6",
+   "type": "string",
+   "description": "HS 6-digit, derived."
+  },
+  {
+   "name": "description",
+   "type": "string",
+   "description": "Description."
+  },
+  {
+   "name": "duty_rate_general",
+   "type": "string",
+   "description": "General (column 1) rate; null if none."
+  },
+  {
+   "name": "duty_rate_special",
+   "type": "string",
+   "description": "Special rate text; null if none."
+  },
+  {
+   "name": "duty_rate_column2",
+   "type": "string",
+   "description": "Column 2 rate."
+  },
+  {
+   "name": "units",
+   "type": "array",
+   "description": "Units of quantity; null if none."
+  }
+ ]
+}

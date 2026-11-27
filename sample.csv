@@ -1,0 +1,101 @@
+hts_code,hs2,hs4,hs6,description,duty_rate_general,duty_rate_special,duty_rate_column2,units
+0101.21.00,01,0101,010121,Purebred breeding animals,Free,,Free,
+0101.29.00,01,0101,010129,Other,Free,,20%,
+0101.30.00.00,01,0101,010130,Asses,6.8%,"Free (A+,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",15%,"[""No.""]"
+0101.90.30.00,01,0101,010190,Imported for immediate slaughter,Free,,Free,"[""No.""]"
+0101.90.40.00,01,0101,010190,Other,4.5%,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",20%,"[""No.""]"
+0102.21.00,01,0102,010221,Purebred breeding animals,Free,,Free,
+0102.29.20,01,0102,010229,Cows imported specially for dairy purposes,Free,,6.6¢/kg,
+0102.29.40,01,0102,010229,Other,1¢/kg,"Free (A+,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",5.5¢/kg,
+0102.31.00,01,0102,010231,Purebred breeding animals,Free,,Free,
+0102.39.00,01,0102,010239,Other,1¢/kg,"Free (A+,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",5.5¢/kg,
+0102.90.00.00,01,0102,010290,Other,1¢/kg,"Free (A+,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",5.5¢/kg,"[""No."", ""kg""]"
+0103.10.00.00,01,0103,010310,Purebred breeding animals,Free,,Free,"[""No.""]"
+0103.91.00,01,0103,010391,Weighing less than 50 kg each,Free,,4.4¢/kg,
+0103.92.00,01,0103,010392,Weighing 50 kg or more each,Free,,4.4¢/kg,
+0104.10.00.00,01,0104,010410,Sheep,Free,,$3/head,"[""No."", ""kg""]"
+0104.20.00.00,01,0104,010420,Goats,68¢/head,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA, PE,S,SG)",$3/head,"[""No.""]"
+0105.11.00,01,0105,010511,Chickens,0.9¢ each,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR, MA,OM, P,PA,PE,S,SG)",4¢ each,
+0105.12.00.00,01,0105,010512,Turkeys,0.9¢ each,"Free (A+,AU,BH, CL,CO,D,E, IL,JO,KR,MA,OM,P,PA, PE,S,SG)",4¢ each,"[""No.""]"
+0105.13.00.00,01,0105,010513,Ducks,0.9¢ each,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",4¢ each,"[""No.""]"
+0105.14.00.00,01,0105,010514,Geese,0.9¢ each,"Free (A+,AU,BH,CL,CO,D,E,IL,JO,KR,MA, OM,P,PA,PE,S,SG)",4¢ each,"[""No.""]"
+0105.15.00.00,01,0105,010515,Guinea fowls,0.9¢ each,"Free (A+,AU,BH,CL,CO,D,E,IL,JO,KR,MA, OM,P,PA,PE,S,SG)",4¢ each,"[""No.""]"
+0105.94.00.00,01,0105,010594,Chickens,2¢/kg,"Free (A+,AU,BH,CL,CO,D,E,IL,JO,KR,MA, OM,P,PA,PE,S,SG)",17.6¢/kg,"[""No."", ""kg""]"
+0105.99.00.00,01,0105,010599,Other,2¢/kg,"Free (A+,AU,BH,CL,CO,D,E,IL,JO,KR,MA, OM,P,PA,PE,S,SG)",17.6¢/kg,"[""No."", ""kg""]"
+0106.11.00.00,01,0106,010611,Primates,Free,,15%,"[""No.""]"
+0106.12.01.00,01,0106,010612,"Whales, dolphins and porpoises (mammals of the order Cetacea); manatees and dugongs (mammals of the order Sirenia); seals, sea lions and walruses (mammals of the suborder Pinnipedia)",Free,,15%,"[""No.""]"
+0106.13.00.00,01,0106,010613,Camels and other camelids (Camelidae),Free,,15%,"[""No.""]"
+0106.14.00.00,01,0106,010614,Rabbits and hares,Free,,15%,"[""No.""]"
+0106.19.30.00,01,0106,010619,Foxes,4.8%,"Free (A+,AU,BH,CL,CO,D,E,IL,JO,KR,MA, OM,P,PA,PE,S,SG)",15%,"[""No.""]"
+0106.19.91,01,0106,010619,Other,Free,,15%,
+0106.20.00.00,01,0106,010620,Reptiles (including snakes and turtles),Free,,15%,"[""No.""]"
+0106.31.00.00,01,0106,010631,Birds of prey,1.8%,"Free (A,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""No.""]"
+0106.32.00.00,01,0106,010632,"Psittaciformes (including parrots, parakeets, macaws and cockatoos)",1.8%,"Free (A,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""No.""]"
+0106.33.00.00,01,0106,010633,Ostriches; emus (Dromaius novaehollandiae),1.8%,"Free (A,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""No.""]"
+0106.39.01.00,01,0106,010639,Other,1.8%,"Free (A,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""No.""]"
+0106.41.00.00,01,0106,010641,Bees,Free,,15%,"[""kg""]"
+0106.49.00,01,0106,010649,Other,Free,,15%,
+0106.90.01,01,0106,010690,Other,Free,,15%,
+0201.10.05,02,0201,020110,Described in general note 15 of the tariff schedule and entered pursuant to its provisions,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",13.2¢/kg,
+0201.10.10,02,0201,020110,Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",13.2¢/kg,
+0201.10.50,02,0201,020110,Other,26.4%,"Free (BH,CL,CO,JO,KR,MA,OM,P,PE,S,SG) See 9822.04.01-9822.04.03 (AU) See 9919.02.01-9919.02.02 (PA)",31.1%,
+0201.20.02.00,02,0201,020120,High-quality beef cuts,4%,"Free (A+,AU,BH,CL,CO,D,E*, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",20%,"[""kg""]"
+0201.20.04.00,02,0201,020120,Other,10%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0201.20.06.00,02,0201,020120,Other,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*, IL,JO,KR,MA,OM,P,PA, PE,S,SG)",13.2¢/kg,"[""kg""]"
+0201.20.10.00,02,0201,020120,High-quality beef cuts,4%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0201.20.30.00,02,0201,020120,Other,10%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0201.20.50,02,0201,020120,Other,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",13.2¢/kg,
+0201.20.80,02,0201,020120,Other,26.4%,"Free (BH,CL,CO,JO,KR,MA,OM,P,PE,S,SG) See 9822.04.01-9822.04.03 (AU) See 9919.02.01-9919.02.02 (PA)",31.1%,
+0201.30.02.00,02,0201,020130,High-quality beef cuts,4%,"Free (A+,AU,BH,CL,CO,D,E*, IL,JO,KR,MA,OM, P,PA, PE,S,SG)",20%,"[""kg""]"
+0201.30.04.00,02,0201,020130,Other,10%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0201.30.06.00,02,0201,020130,Other,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",13.2¢/kg,"[""kg""]"
+0201.30.10.00,02,0201,020130,High-quality beef cuts,4%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0201.30.30.00,02,0201,020130,Other,10%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0201.30.50,02,0201,020130,Other,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",13.2¢/kg,
+0201.30.80,02,0201,020130,Other,26.4%,"Free (BH,CL,CO,JO,KR,MA,OM,P,PE,S,SG) See 9822.04.01-9822.04.03 (AU) See 9919.02.01-9919.02.02 (PA)",31.1%,
+0202.10.05,02,0202,020210,Described in general note 15 of the tariff schedule and entered pursuant to its provisions,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",13.2¢/kg,
+0202.10.10,02,0202,020210,Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",13.2¢/kg,
+0202.10.50,02,0202,020210,Other,26.4%,"Free (BH,CL,CO,JO,KR,MA,OM,P,PE,S,SG) See 9822.04.01-9822.04.03 (AU) See 9919.02.01-9919.02.02 (PA)",31.1%,
+0202.20.02.00,02,0202,020220,High-quality beef cuts,4%,"Free (A+,AU,BH,CL,CO,D,E*, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",20%,"[""kg""]"
+0202.20.04.00,02,0202,020220,Other,10%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0202.20.06.00,02,0202,020220,Other,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",13.2¢/kg,"[""kg""]"
+0202.20.10.00,02,0202,020220,High-quality beef cuts,4%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0202.20.30.00,02,0202,020220,Other,10%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0202.20.50,02,0202,020220,Other,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",13.2¢/kg,
+0202.20.80.00,02,0202,020220,Other,26.4%,"Free (BH,CL,CO,JO,KR,MA,OM,P,PE,S,SG) See 9822.04.01-9822.04.03 (AU) See 9919.02.01-9919.02.02 (PA)",31.1%,"[""kg""]"
+0202.30.02.00,02,0202,020230,High-quality beef cuts,4%,"Free (A,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0202.30.04.00,02,0202,020230,Other,10%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0202.30.06.00,02,0202,020230,Other,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",13.2¢/kg,"[""kg""]"
+0202.30.10.00,02,0202,020230,High-quality beef cuts,4%,"Free (A*,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0202.30.30.00,02,0202,020230,Other,10%,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",20%,"[""kg""]"
+0202.30.50,02,0202,020230,Other,4.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E*,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",13.2¢/kg,
+0202.30.80,02,0202,020230,Other,26.4%,"Free (BH,CL,CO,JO,KR,MA,OM,P,PE,S,SG) See 9822.04.01-9822.04.03 (AU) See 9919.02.01-9919.02.02 (PA)",31.1%,
+0203.11.00.00,02,0203,020311,Carcasses and half-carcasses,Free,,5.5¢/kg,"[""kg""]"
+0203.12.10,02,0203,020312,Processed,1.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",7.2¢/kg,
+0203.12.90,02,0203,020312,Other,Free,,5.5¢/kg,
+0203.19.20,02,0203,020319,Processed,1.4¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",7.2¢/kg,
+0203.19.40,02,0203,020319,Other,Free,,5.5¢/kg,
+0203.21.00.00,02,0203,020321,Carcasses and half-carcasses,Free,,5.5¢/kg,"[""kg""]"
+0203.22.10.00,02,0203,020322,Processed,1.4¢/kg,"Free (A,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",7.2¢/kg,"[""kg""]"
+0203.22.90.00,02,0203,020322,Other,Free,,5.5¢/kg,"[""kg""]"
+0203.29.20.00,02,0203,020329,Processed,1.4¢/kg,"Free (A,AU,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",7.2¢/kg,"[""kg""]"
+0203.29.40.00,02,0203,020329,Other,Free,,5.5¢/kg,"[""kg""]"
+0204.10.00.00,02,0204,020410,"Carcasses and half-carcasses of lamb, fresh or chilled",0.7¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",15.4¢/kg,"[""kg""]"
+0204.21.00.00,02,0204,020421,Carcasses and half-carcasses,2.8¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR, MA,OM,P,PA,PE,S, SG)",11¢/kg,"[""kg""]"
+0204.22.20,02,0204,020422,Lamb,0.7¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",15.4¢/kg,
+0204.22.40.00,02,0204,020422,Other,2.8¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",11¢/kg,"[""kg""]"
+0204.23.20.00,02,0204,020423,Lamb,0.7¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",15.4¢/kg,"[""kg""]"
+0204.23.40.00,02,0204,020423,Other,2.8¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",11¢/kg,"[""kg""]"
+0204.30.00.00,02,0204,020430,"Carcasses and half-carcasses of lamb, frozen",0.7¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",15.4¢/kg,"[""kg""]"
+0204.41.00.00,02,0204,020441,Carcasses and half-carcasses,2.8¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",11¢/kg,"[""kg""]"
+0204.42.20,02,0204,020442,Lamb,0.7¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",15.4¢/kg,
+0204.42.40.00,02,0204,020442,Other,2.8¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",11¢/kg,"[""kg""]"
+0204.43.20.00,02,0204,020443,Lamb,0.7¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",15.4¢/kg,"[""kg""]"
+0204.43.40.00,02,0204,020443,Other,2.8¢/kg,"Free (A+,AU,BH,CL,CO,D,E, IL,JO,KR,MA,OM,P,PA,PE,S, SG)",11¢/kg,"[""kg""]"
+0204.50.00.00,02,0204,020450,Meat of goats,Free,,11¢/kg,"[""kg""]"
+0205.00.00.00,02,0205,020500,"Meat of horses, asses, mules or hinnies, fresh, chilled or frozen",Free,,Free,"[""kg""]"
+0206.10.00.00,02,0206,020610,"Of bovine animals, fresh or chilled",Free,,30%,"[""kg""]"
+0206.21.00.00,02,0206,020621,Tongues,Free,,30%,"[""kg""]"
+0206.22.00.00,02,0206,020622,Livers,Free,,30%,"[""kg""]"
+0206.29.00.00,02,0206,020629,Other,Free,,30%,"[""kg""]"
+0206.30.00.00,02,0206,020630,"Of swine, fresh or chilled",Free,,30%,"[""kg""]"
