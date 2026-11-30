@@ -72,7 +72,7 @@ Found an error or want a field added? Open an issue in this repository.
 
 ## More open data APIs
 
-Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples. Fields, extract and FAQ for this dataset: [adminglobalcostdata.github.io/datasets/us-hts-tariff.html](https://adminglobalcostdata.github.io/datasets/us-hts-tariff.html).
 
 Same theme:
 - [EU TARIC Tariff Measures - 162k duties by HS code](https://github.com/adminglobalcostdata/eu-taric-tariff-measures)
